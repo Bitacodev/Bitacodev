@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Bitacodev</title>
+  <desc id="desc">Software Developer — Learning by building</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090b"/>
+      <stop offset="1" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+  <path d="M0 206H1200" stroke="#27272a" stroke-width="1"/>
+  <path d="M72 205H238" stroke="url(#accent)" stroke-width="3"/>
+  <circle cx="1100" cy="48" r="82" fill="#7c3aed" opacity=".08"/>
+  <circle cx="1100" cy="48" r="52" fill="none" stroke="#a78bfa" stroke-opacity=".16"/>
+  <text x="72" y="104" fill="#f4f4f5" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">Bitacodev</text>
+  <text x="74" y="151" fill="#a1a1aa" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="500" letter-spacing="3">SOFTWARE DEVELOPER</text>
+  <path d="M1070 80l30-30 30 30-30 30z" fill="none" stroke="url(#accent)" stroke-width="2"/>
+  <path d="M1087 80l13-13 13 13-13 13z" fill="#a78bfa" opacity=".65"/>
+</svg>
