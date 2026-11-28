@@ -1,16 +1,25 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/bitacodev-banner.svg" alt="Bitacodev — Software Developer" width="100%">
+</p>
 
-<!--
-**Bitacodev/Bitacodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Learning by building. Exploring ideas. Solving practical problems.
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About
+
+I learn by building real software: exploring new technologies, testing ideas, and solving practical problems along the way.
+
+My interests include full-stack development, backend systems, AI-assisted development, and automation.
+
+### Toolkit & interests
+
+- **Backend:** Python, Django, API development
+- **Frontend:** React, TypeScript
+- **Exploring:** AI, automation, Linux and developer tools
+
+### Contact
+
+[GitHub](https://github.com/bitacodev)
